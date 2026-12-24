@@ -1,26 +1,4 @@
 [
-  {
-    "id": 1,
-    "nom": "Développé couché",
-    "categorie": "Chest",
-    "series": 4,
-    "repetitions": 10,
-    "poids": 40.0
-  },
-  {
-    "id": 2,
-    "nom": "Squat",
-    "categorie": "Legs",
-    "series": 4,
-    "repetitions": 8,
-    "poids": 50.0
-  },
-  {
-    "id": 82,
-    "nom": "Bent-over Lateral Raises",
-    "categorie": "Shoulders",
-    "series": 4,
-    "repetitions": 10,
-    "poids": 20.0
-  }
+  {"id": 1, "nom": "Développé couché", "categorie": "Chest", "series": 4, "repetitions": 10, "poids": 40.0},
+  {"id": 2, "nom": "Squat", "categorie": "Legs", "series": 4, "repetitions": 8, "poids": 50.0}
 ]
