@@ -1,0 +1,12 @@
+# Déclaration d'usage de l'IA
+nous avons utilisées les ai  (Claude).
+
+**Pour quoi :** correction le code (Python, HTML, CSS, JavaScript), importation de clés API,vérifier l'algorithme python
+
+**Ce que nous avons vérifié, corrigé ou testé :**nous avons surtout utilisé Claude pour débugger la liaison app.py/API, vérifier le recalcul du volume après suppression, stabiliser les filtres et valider les saisies, puis j'ai testé chaque correction moi-même en local.
+Routes & erreurs API (app.py / JS): revoir la gestion des réponses HTTP, du JSON et des
+exceptions lors des appels.Calcul du volume: garder le total cohérent avec Ma séance après ajout ou suppression
+(Supprimer).Filtres & recherche éviter les conflits entre les catégories et la barre de recherche. Validation des entrées: bloquer les valeurs vides, négatives ou nulles (séries, répétitions, poids).,
+**Ce que nous avons expliquer :** Chayma Farhaty HTML,CSS,JAVAScript(ayant fait un Bac Informatique, je maîtrisais les bases de l'algorithmique et du code, mais je n'avais pas encore l'habitude de relier concrètement une interface HTML/CSS/JS à un serveur Python. J'ai donc utilisé Claude pour m'aider à mettre en place le lancement de la page HTML via app.py et à comprendre comment les deux côtés communiquent  )
+Eya Ben Ahmed DataJSON,Python(Ayant un baccalauréat en mathématiques, j'avais acquis de bonnes capacités en logique et en résolution de problèmes. Grâce à une certification en automatisation avec Python, j'ai développé mes premières compétences en programmation. J'ai utilisé Claude comme assistant pour m'aider à comprendre l'architecture du projet, faciliter l'intégration entre le frontend et le backend et résoudre certaines difficultés techniques. L'objectif était d'apprendre de nouvelles notions et d'améliorer mon travail, et non de laisser l'IA réaliser le projet à ma place.)
+Wyssel Hajji API(Ayant obtenu un baccalauréat en sciences expérimentales, je possédais des bases en raisonnement scientifique, mais je souhaitais approfondir mes compétences en développement informatique. J'ai utilisé Claude principalement pour m'accompagner dans l'intégration et la gestion des API, ainsi que pour corriger les erreurs de code et améliorer la qualité linguistique des textes et des interfaces. Cela m'a permis de mieux comprendre les échanges de données entre les différentes parties de l'application et d'améliorer la qualité finale du projet.)
