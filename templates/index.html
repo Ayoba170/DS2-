@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gym Workout Builder</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Gym Workout Builder</h1>
+    <p>Volume de la séance : <strong id="volume">0</strong> kg</p>
+  </header>
+  <p id="message" role="status"></p>
+  <main>
+    <section>
+      <h2>Exercices</h2>
+      <nav id="categories"></nav>
+      <div class="saisie">
+        <label>Séries <input id="series" type="number" value="4" min="1" max="20"></label>
+        <label>Répétitions <input id="repetitions" type="number" value="10" min="1" max="100"></label>
+        <label>Poids (kg) <input id="poids" type="number" value="20" min="0" max="500" step="0.5"></label>
+      </div>
+      <div id="exercices"><p>Choisissez une catégorie.</p></div>
+    </section>
+    <aside>
+      <h2>Ma séance</h2>
+      <input id="recherche" type="search" placeholder="Rechercher par nom ou catégorie">
+      <ul id="seance"></ul>
+      <button id="repos">Repos 60 s</button>
+    </aside>
+  </main>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

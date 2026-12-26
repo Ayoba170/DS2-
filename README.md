@@ -1,4 +1,5 @@
 # DS2-
+DS2
 # Workout Builder
 
 ## Description
@@ -20,3 +21,5 @@
 
 ## Objectif
 Aider les sportifs, débutants comme confirmés, à préparer des séances claires et structurées.
+Projet réalisée Par: Chaima Farhaty,Eya Ben Ahmed et Wyssel Hajji
+
